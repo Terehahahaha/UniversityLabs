@@ -1,15 +1,37 @@
 # Visual Studio
 .vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IntelliSense / кеши
 *.ipch
 *.VC.db
 *.opendb
 
-# Build files
-bin/
-obj/
+# Build-артефакты
+[Bb]in/
+[Oo]bj/
+*.log
 
-# Archives
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Архивы и большие файлы
 *.zip
 *.7z
-*.tar
 *.rar
+*.tar
+*.gz
