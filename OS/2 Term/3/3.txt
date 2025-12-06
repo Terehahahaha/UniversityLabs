@@ -1,0 +1,5 @@
+expr+
+qsort не компилится
+msort+
+phil+
+chess не компилится

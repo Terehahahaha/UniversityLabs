@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: mystring
+Version: 0.1
+Summary: MyString C++ class wrapped for Python (ООП1 ЛР1)
+Author: Student
+Dynamic: author
+Dynamic: summary

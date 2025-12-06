@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.ipch
+*.VC.db
+*.opendb
+
+# Build files
+bin/
+obj/
+
+# Archives
+*.zip
+*.7z
+*.tar
+*.rar

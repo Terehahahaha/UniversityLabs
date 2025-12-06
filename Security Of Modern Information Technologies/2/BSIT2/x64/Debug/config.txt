@@ -1,0 +1,3 @@
+SourceDir=C:\TestData
+ZipPath=C:\Backups\backup.zip
+Masks=*.txt;*.docx;report.pdf

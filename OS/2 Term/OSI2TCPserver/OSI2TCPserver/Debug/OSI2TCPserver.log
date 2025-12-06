@@ -1,0 +1,60 @@
+﻿  tcpserver.cpp
+C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(235,56): error C2079: "iss" использует не имеющую определения структуру class "std::basic_istringstream<char,std::char_traits<char>,std::allocator<char>>"
+C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(235,59): error C2440: инициализация: невозможно преобразовать "std::string" в "int"
+      C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(235,59):
+      Для выполнения данного преобразования нет доступного оператора преобразования, определенного пользователем, или вызов оператора невозможен
+  
+C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,47): error C2677: бинарный ">>": не найден глобальный оператор, принимающий тип "std::string" (или приемлемое преобразование отсутствует)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xstring(3371,32):
+      может быть "std::basic_istream<_Elem,_Traits> &std::operator >>(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          'std::basic_istream<_Elem,_Traits> &std::operator >>(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &)': не удалось вывести аргумент шаблон для 'std::basic_istream<_Elem,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(849,32):
+      или       "std::basic_istream<_Elem,_Traits> &std::operator >>(std::basic_istream<_Elem,_Traits> &,_Elem *)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          'std::basic_istream<_Elem,_Traits> &std::operator >>(std::basic_istream<_Elem,_Traits> &,_Elem *)': не удалось вывести аргумент шаблон для 'std::basic_istream<_Elem,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(854,31):
+      или       "std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,signed char *)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          'std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,signed char *)': не удалось вывести аргумент шаблон для 'std::basic_istream<char,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(859,31):
+      или       "std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,unsigned char *)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          'std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,unsigned char *)': не удалось вывести аргумент шаблон для 'std::basic_istream<char,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(865,32):
+      или       "std::basic_istream<_Elem,_Traits> &std::operator >>(std::basic_istream<_Elem,_Traits> &,_Elem &)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          'std::basic_istream<_Elem,_Traits> &std::operator >>(std::basic_istream<_Elem,_Traits> &,_Elem &)': не удалось вывести аргумент шаблон для 'std::basic_istream<_Elem,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(888,31):
+      или       "std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,signed char &)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          'std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,signed char &)': не удалось вывести аргумент шаблон для 'std::basic_istream<char,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(894,31):
+      или       "std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,unsigned char &)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          'std::basic_istream<char,_Traits> &std::operator >>(std::basic_istream<char,_Traits> &,unsigned char &)': не удалось вывести аргумент шаблон для 'std::basic_istream<char,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(907,9):
+      или       "_Istr &&std::operator >>(_Istr &&,_Ty &&)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(237,43):
+          "_Istr &&std::operator >>(_Istr &&,_Ty &&)": не удается вывести аргумент шаблон для "__formal"
+              C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\istream(906,102):
+              "<template-parameter>": невозможно создать указатель на ссылку
+  
+C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(239,42): error C2672: "std::getline": не найдена соответствующая перегруженная функция
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\string(82,32):
+      может быть "std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(239,42):
+          'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &)': не удалось вывести аргумент шаблон для 'std::basic_istream<_Elem,_Traits> &' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\string(75,32):
+      или       "std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(239,42):
+          "std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)": ожидаются аргументы 3 — 2 предоставлены
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\string(68,32):
+      или       "std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(239,42):
+          'std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &)': не удалось вывести аргумент шаблон для 'std::basic_istream<_Elem,_Traits> &&' из 'int'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\string(25,32):
+      или       "std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)"
+          C:\Users\Admin\source\repos\OSI2TCPserver\tcpserver.cpp(239,42):
+          "std::basic_istream<_Elem,_Traits> &std::getline(std::basic_istream<_Elem,_Traits> &&,std::basic_string<_Elem,_Traits,_Alloc> &,const _Elem)": ожидаются аргументы 3 — 2 предоставлены
+  

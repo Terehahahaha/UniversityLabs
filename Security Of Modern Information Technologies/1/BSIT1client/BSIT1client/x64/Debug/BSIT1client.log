@@ -1,0 +1,4 @@
+﻿  Client.cpp
+C:\Users\Admin\source\repos\BSIT1client\Client.cpp(162,1): warning C4715: Connect: значение возвращается не при всех путях выполнения
+  FileManagerRPC_c.c
+  BSIT1client.vcxproj -> C:\Users\Admin\source\repos\BSIT1client\x64\Debug\BSIT1client.exe

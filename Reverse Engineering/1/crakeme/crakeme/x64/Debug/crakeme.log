@@ -1,0 +1,32 @@
+﻿  crackme.cpp
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(280,5): error C4235: использовано нестандартное расширение: ключевое слово "__asm" данной архитектурой не поддерживается
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(281,9): error C2065: mov: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(281,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "al"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(281,13): error C2065: al: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(282,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "cmp"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(282,9): error C2065: cmp: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(282,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "al"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(282,13): error C2065: al: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(285,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "jne"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(285,9): error C2065: jne: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(285,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "success_lbl"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(285,13): error C2065: success_lbl: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(287,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "mov"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(287,9): error C2065: mov: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(287,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(287,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(288,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "jmp"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(288,9): error C2065: jmp: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(288,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "end_lbl"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(288,13): error C2065: end_lbl: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(289,9): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "success_lbl"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(290,9): error C2065: mov: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(290,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "eax"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(290,13): error C2065: eax: необъявленный идентификатор
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(291,13): error C2146: синтаксическая ошибка: отсутствие ";" перед идентификатором "end_lbl"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(292,5): error C2059: синтаксическая ошибка: }
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(360,1): warning C4002: слишком много аргументов для вызова макроса, подобного функции, "ENC_STR"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(364,1): warning C4002: слишком много аргументов для вызова макроса, подобного функции, "ENC_STR"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(368,1): warning C4002: слишком много аргументов для вызова макроса, подобного функции, "ENC_STR"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(372,1): warning C4002: слишком много аргументов для вызова макроса, подобного функции, "ENC_STR"
+C:\Users\Admin\source\repos\crakeme\crackme.cpp(376,1): warning C4002: слишком много аргументов для вызова макроса, подобного функции, "ENC_STR"
